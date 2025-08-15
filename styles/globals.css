@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Import the Inter font from Google Fonts.  
+  It's recommended to specify multiple weights upfront to avoid Flash of
+  Unstyled Text (FOUT) when switching between heading weights.  
+*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+html {
+  /* Enable smooth scrolling for anchor links. */
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply font-sans bg-brand-bg text-brand-text;
+  /* Make sure the content takes up at least the full viewport height. */
+  min-height: 100vh;
+}
+
+/* Custom scrollbar styling for a subtle look on dark backgrounds. */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
